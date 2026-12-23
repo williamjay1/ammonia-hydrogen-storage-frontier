@@ -2,6 +2,10 @@
 
 **Version 2.0.0** · Junjie Zhang and Siyu Wang
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25571961.svg)](https://doi.org/10.5281/zenodo.25571961)
+
+Cite [version 2.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25571961) for this study. The [supplementary ZIP](https://github.com/williamjay1/ammonia-hydrogen-storage-frontier/releases/download/v2.0.0/Project12_Processes_S1.zip) contains the contents of the archived `processes/` directory, including its checksums.
+
 The [current study](processes/) asks how large an ammonia tank must be to attain the minimum hydrogen injection rating at fixed withdrawal capacity and working gas. The analysis covers 15 locations in five EU countries with one continuous hourly balance across nine evaluation years. These are engineering scenarios using weather profiles at industrial coordinates.
 
 Start with the [reproduction guide](processes/README.md) or the [model and numerical bounds](processes/MODEL.md). For the main comparison use [plateau.csv](processes/results/plateau.csv), [min_I.csv](processes/results/min_I.csv) and [intervals.csv](processes/results/intervals.csv). The [inputs and source terms](processes/inputs/) and [figures](processes/figures/) are included. From a new Python 3.12 environment run

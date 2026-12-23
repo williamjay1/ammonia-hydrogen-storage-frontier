@@ -3,6 +3,7 @@ message: "Please cite this versioned research code and data when using it."
 type: software
 title: "Hydrogen Injection Limits and Ammonia Buffer Sizing in Europe"
 version: 2.0.0
+doi: 10.5281/zenodo.25571961
 date-released: 2026-12-23
 abstract: >-
   Hourly models for sizing hydrogen injection and ammonia storage under constant
