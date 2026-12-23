@@ -1,4 +1,23 @@
-# Ammonia process flexibility and hydrogen-storage service frontiers
+# Hydrogen Injection Limits and Ammonia Buffer Sizing in Europe
+
+**Version 2.0.0** · Junjie Zhang and Siyu Wang
+
+The [current study](processes/) asks how large an ammonia tank must be to attain the minimum hydrogen injection rating at fixed withdrawal capacity and working gas. The analysis covers 15 locations in five EU countries with one continuous hourly balance across nine evaluation years. These are engineering scenarios using weather profiles at industrial coordinates.
+
+Start with the [reproduction guide](processes/README.md) or the [model and numerical bounds](processes/MODEL.md). For the main comparison use [plateau.csv](processes/results/plateau.csv), [min_I.csv](processes/results/min_I.csv) and [intervals.csv](processes/results/intervals.csv). The [inputs and source terms](processes/inputs/) and [figures](processes/figures/) are included. From a new Python 3.12 environment run
+
+    cd processes
+    python reproduce.py --verify
+    python -m pip install -r requirements.txt
+    python paper_checks.py
+
+The two studies answer different design questions. The earlier release coupled both flow ratings. The new implementation minimizes injection separately at a given withdrawal capacity, then finds the least product inventory attaining that rating. For the new study use only the files under `processes/`. The remaining analysis directories at the repository root are the earlier benchmark.
+
+Original code is available under the [MIT license](LICENSE). Original results and figures are CC BY 4.0. Third party inputs retain the [provider terms](processes/inputs/DATA_LICENSES.md). The [Zenodo concept record](https://doi.org/10.5281/zenodo.23083433) links the versions. Cite the particular version used.
+
+## Earlier benchmark
+
+[Version 1.0.1](https://doi.org/10.5281/zenodo.23083434) preserves the original study by Siyu Wang and Junjie Zhang. The following instructions refer to its files at the repository root.
 
 Reproducible engineering model, public-data extracts, complete numerical results,
 and publication figures accompanying **Process flexibility and product buffering
@@ -84,7 +103,4 @@ at 1200 dpi, not enlarged from a low-resolution image.
 
 ## Cite and archive
 
-Use `CITATION.cff` to cite this software/data release. The repository and tagged
-release provide a public versioned record. No archival DOI has yet been minted;
-do not cite a fictitious DOI. A later external archival deposit can add a DOI
-without changing the reported scientific results.
+Use [the archived fixed ratio benchmark](https://doi.org/10.5281/zenodo.23083434) when citing the earlier results above. The root CITATION.cff describes the current release.

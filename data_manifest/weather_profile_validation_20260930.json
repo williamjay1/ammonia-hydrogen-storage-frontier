@@ -1,6 +1,5 @@
 {
   "status": "passed",
-  "sample_path": "archival-path:d/MLWork/project12_h2flex_eu/datasets/eho_ammonia_site_clusters_v1_20260930.csv",
   "sample_rows": 15,
   "sites_validated": 15,
   "years": [

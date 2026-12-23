@@ -1,21 +1,28 @@
 cff-version: 1.2.0
 message: "Please cite this versioned research code and data when using it."
 type: software
-title: "Ammonia process flexibility and hydrogen-storage service frontiers"
-version: 1.0.0
-date-released: 2026-10-01
+title: "Hydrogen Injection Limits and Ammonia Buffer Sizing in Europe"
+version: 2.0.0
+date-released: 2026-12-23
+abstract: >-
+  Hourly models for sizing hydrogen injection and ammonia storage under constant
+  delivery. The processes directory contains frozen inputs for 15 European
+  locations, the circulation algorithm, independent optimization checks and
+  complete numerical results for 2015 through 2023. The earlier coupled
+  rating benchmark is retained for replication.
 authors:
-  - family-names: Wang
-    given-names: Siyu
-    orcid: "https://orcid.org/0009-0006-0106-1018"
   - family-names: Zhang
     given-names: Junjie
     orcid: "https://orcid.org/0009-0004-8821-4018"
+  - family-names: Wang
+    given-names: Siyu
+    orcid: "https://orcid.org/0009-0006-0106-1018"
 repository-code: "https://github.com/williamjay1/ammonia-hydrogen-storage-frontier"
 url: "https://github.com/williamjay1/ammonia-hydrogen-storage-frontier"
 license: MIT
 keywords:
   - hydrogen storage
+  - injection capacity
   - ammonia
   - process flexibility
   - product buffering

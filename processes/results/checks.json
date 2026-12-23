@@ -1,0 +1,17 @@
+{
+  "python": "3.12.10",
+  "scipy": "1.18.0",
+  "pandas": "3.0.5",
+  "numpy": "2.5.1",
+  "numba": "0.67.0",
+  "exhaustive": 100,
+  "max_passes": 10,
+  "max_violation": 4.902966921349616e-12,
+  "matched_legacy": 405,
+  "multi_run": 137,
+  "zero_lower": 68,
+  "false24": 12,
+  "rigid": 1800,
+  "stock24": 176,
+  "true24": 89
+}
